@@ -26,7 +26,7 @@ uuid = { version = "1.18.1", features = ["v4"] }
 tokio-postgres = { version = "0.7", features = ["with-chrono-0_4"] }
 deadpool-postgres = "0.14.1"
 csv = "1.3.1"
-bytes = "1.10.1"
+bytes = "1.11.1"
 futures-util = "0.3.31"
 tempfile = "3.23.0"
 rayon = "1.11.0"
